@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#020817"/><stop offset=".55" stop-color="#082b55"/><stop offset="1" stop-color="#030916"/></linearGradient>
+ <radialGradient id="planet"><stop stop-color="#7de5ff"/><stop offset=".5" stop-color="#1978b8"/><stop offset="1" stop-color="#061a3c"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff3a0"/><stop offset=".45" stop-color="#ffbe36"/><stop offset="1" stop-color="#d87812"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#123c68" stop-opacity=".92"/><stop offset="1" stop-color="#07162e" stop-opacity=".95"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g fill="#d9f5ff" opacity=".8">
+<circle cx="31" cy="17" r="2" /><circle cx="228" cy="100" r="1" /><circle cx="425" cy="183" r="1" /><circle cx="622" cy="266" r="1" /><circle cx="819" cy="349" r="1" /><circle cx="1016" cy="432" r="1" /><circle cx="1213" cy="515" r="1" /><circle cx="1410" cy="598" r="2" /><circle cx="7" cy="81" r="1" /><circle cx="204" cy="164" r="1" /><circle cx="401" cy="247" r="1" /><circle cx="598" cy="330" r="1" /><circle cx="795" cy="413" r="1" /><circle cx="992" cy="496" r="1" /><circle cx="1189" cy="579" r="2" /><circle cx="1386" cy="62" r="1" /><circle cx="1583" cy="145" r="1" /><circle cx="180" cy="228" r="1" /><circle cx="377" cy="311" r="1" /><circle cx="574" cy="394" r="1" /><circle cx="771" cy="477" r="1" /><circle cx="968" cy="560" r="2" /><circle cx="1165" cy="43" r="1" /><circle cx="1362" cy="126" r="1" /><circle cx="1559" cy="209" r="1" /><circle cx="156" cy="292" r="1" /><circle cx="353" cy="375" r="1" /><circle cx="550" cy="458" r="1" /><circle cx="747" cy="541" r="2" /><circle cx="944" cy="24" r="1" /><circle cx="1141" cy="107" r="1" /><circle cx="1338" cy="190" r="1" /><circle cx="1535" cy="273" r="1" /><circle cx="132" cy="356" r="1" /><circle cx="329" cy="439" r="1" /><circle cx="526" cy="522" r="2" /><circle cx="723" cy="5" r="1" /><circle cx="920" cy="88" r="1" /><circle cx="1117" cy="171" r="1" /><circle cx="1314" cy="254" r="1" /><circle cx="1511" cy="337" r="1" /><circle cx="108" cy="420" r="1" /><circle cx="305" cy="503" r="2" /><circle cx="502" cy="586" r="1" /><circle cx="699" cy="69" r="1" /><circle cx="896" cy="152" r="1" /><circle cx="1093" cy="235" r="1" /><circle cx="1290" cy="318" r="1" /><circle cx="1487" cy="401" r="1" /><circle cx="84" cy="484" r="2" /><circle cx="281" cy="567" r="1" /><circle cx="478" cy="50" r="1" /><circle cx="675" cy="133" r="1" /><circle cx="872" cy="216" r="1" /><circle cx="1069" cy="299" r="1" /><circle cx="1266" cy="382" r="1" /><circle cx="1463" cy="465" r="2" /><circle cx="60" cy="548" r="1" /><circle cx="257" cy="31" r="1" /><circle cx="454" cy="114" r="1" /><circle cx="651" cy="197" r="1" /><circle cx="848" cy="280" r="1" /><circle cx="1045" cy="363" r="1" /><circle cx="1242" cy="446" r="2" /><circle cx="1439" cy="529" r="1" /><circle cx="36" cy="12" r="1" /><circle cx="233" cy="95" r="1" /><circle cx="430" cy="178" r="1" /><circle cx="627" cy="261" r="1" /><circle cx="824" cy="344" r="1" /><circle cx="1021" cy="427" r="2" /><circle cx="1218" cy="510" r="1" /><circle cx="1415" cy="593" r="1" /><circle cx="12" cy="76" r="1" /><circle cx="209" cy="159" r="1" /><circle cx="406" cy="242" r="1" /><circle cx="603" cy="325" r="1" /><circle cx="800" cy="408" r="2" /><circle cx="997" cy="491" r="1" /><circle cx="1194" cy="574" r="1" /><circle cx="1391" cy="57" r="1" /><circle cx="1588" cy="140" r="1" /><circle cx="185" cy="223" r="1" /><circle cx="382" cy="306" r="1" /><circle cx="579" cy="389" r="2" /><circle cx="776" cy="472" r="1" /><circle cx="973" cy="555" r="1" /><circle cx="1170" cy="38" r="1" /><circle cx="1367" cy="121" r="1" /><circle cx="1564" cy="204" r="1" /><circle cx="161" cy="287" r="1" /><circle cx="358" cy="370" r="2" /><circle cx="555" cy="453" r="1" /><circle cx="752" cy="536" r="1" /><circle cx="949" cy="19" r="1" /><circle cx="1146" cy="102" r="1" /><circle cx="1343" cy="185" r="1" /><circle cx="1540" cy="268" r="1" /><circle cx="137" cy="351" r="2" /><circle cx="334" cy="434" r="1" />
+</g>
+<circle cx="1240" cy="245" r="178" fill="url(#planet)" stroke="#64d7ff" stroke-width="3"/>
+<path d="M1085 200 Q1220 120 1380 190 M1080 290 Q1240 355 1400 270 M1150 110 Q1230 240 1300 410" fill="none" stroke="#78dfff" stroke-opacity=".32" stroke-width="12"/>
+<circle cx="410" cy="390" r="230" fill="url(#planet)" stroke="#9ceaff" stroke-width="3"/>
+<path d="M225 330 Q380 250 585 360 M220 450 Q420 540 610 430 M320 190 Q390 370 480 600" fill="none" stroke="#b2f0ff" stroke-opacity=".25" stroke-width="16"/>
+<ellipse cx="410" cy="390" rx="320" ry="70" transform="rotate(-18 410 390)" fill="none" stroke="#d6f7ff" stroke-opacity=".45" stroke-width="4"/>
+<g filter="url(#glow)" fill="#7eeaff"><path d="M770 240 l28 -65 28 65 70 12 -70 12 -28 68 -28 -68 -68 -12z" opacity=".7"/></g>
+<text x="800" y="90" fill="#eaf8ff" font-family="Arial,sans-serif" font-size="76" font-weight="900" text-anchor="middle" letter-spacing="3">INTERPLANETARY</text>
+<text x="800" y="142" fill="url(#gold)" font-family="Arial,sans-serif" font-size="34" font-weight="800" text-anchor="middle" letter-spacing="4">THE DIGITAL ECONOMIC CIVILIZATION</text>
+<text x="800" y="188" fill="#f5fbff" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">PLAY  •  WORK  •  BUILD  •  TRADE  •  THRIVE</text>
+<!-- futuristic skyline -->
+<g fill="#071b36" stroke="#3ecaff" stroke-width="2">
+<path d="M0 650 L0 570 60 570 60 620 100 620 100 510 145 510 145 650 200 650 200 560 250 560 250 640 300 640 300 480 345 480 345 650 400 650 400 550 445 550 445 650 500 650 500 530 550 530 550 650 600 650 600 570 650 570 650 650 700 650 700 420 735 420 735 650 770 650 770 350 810 350 810 650 850 650 850 470 900 470 900 650 950 650 950 520 1000 520 1000 650 1050 650 1050 560 1100 560 1100 650 1150 650 1150 500 1200 500 1200 650 1250 650 1250 560 1300 560 1300 650 1350 650 1350 480 1400 480 1400 650 1450 650 1450 570 1500 570 1500 650 1600 650 1600 900 0 900z"/>
+<path d="M770 350 L790 270 810 350 M780 420 L800 310 820 420 M720 650 L800 210 880 650" fill="none" stroke="#83e8ff" stroke-width="5"/>
+</g>
+<g stroke="#2cc9ff" opacity=".75" fill="none"><path d="M0 680 H1600 M0 735 H1600 M200 650 L200 900 M1400 650 L1400 900"/></g>
+<!-- floating info panels -->
+<rect x="55" y="245" width="390" height="195" rx="22" fill="url(#glass)" stroke="#45d8ff" stroke-width="3"/>
+<text x="85" y="295" fill="#fff" font-family="Arial" font-size="28" font-weight="bold">THE AI TRANSITION</text>
+<text x="85" y="340" fill="#dceeff" font-family="Arial" font-size="22">Automation is reshaping work.</text>
+<text x="85" y="374" fill="#dceeff" font-family="Arial" font-size="22">People need new ways to</text>
+<text x="85" y="408" fill="url(#gold)" font-family="Arial" font-size="25" font-weight="bold">create value and earn.</text>
+<rect x="1150" y="460" width="390" height="190" rx="22" fill="url(#glass)" stroke="#45d8ff" stroke-width="3"/>
+<text x="1180" y="510" fill="#fff" font-family="Arial" font-size="28" font-weight="bold">A NEW FRONTIER</text>
+<text x="1180" y="550" fill="#dceeff" font-family="Arial" font-size="21">A shared digital economy</text>
+<text x="1180" y="582" fill="#dceeff" font-family="Arial" font-size="21">for builders, creators,</text>
+<text x="1180" y="614" fill="url(#gold)" font-family="Arial" font-size="23" font-weight="bold">traders and innovators.</text>
+<rect x="55" y="700" width="1490" height="150" rx="28" fill="#031329" stroke="#3bcfff" stroke-width="3" opacity=".97"/>
+<g fill="#f2f9ff" font-family="Arial" font-size="25" font-weight="bold">
+<text x="105" y="755">OWN LAND &amp; PLANETS</text><text x="490" y="755">BUILD COMPANIES</text><text x="870" y="755">CREATE SERVICES</text><text x="1235" y="755">TRADE GLOBALLY</text>
+</g>
+<g fill="url(#gold)" font-family="Arial" font-size="31" font-weight="900">
+<text x="800" y="812" text-anchor="middle">A PERSISTENT UNIVERSE. NEW ECONOMIC POSSIBILITIES.</text>
+</g>
+</svg>
