@@ -2,7 +2,7 @@
 ## The Digital Economic Civilization
 ### Play • Work • Build • Trade • Thrive
 
-![INTERPLANETARY — A new economic civilization across the stars](assets/interplanetary-poster.jpg)
+![INTERPLANETARY — A new economic civilization across the stars](assets/interplanetary-poster.svg)
 
 **An open concept for a persistent multiplayer universe where people can build businesses, create services, trade resources, and explore new forms of economic participation.**
 
